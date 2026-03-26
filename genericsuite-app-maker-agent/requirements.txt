@@ -129,7 +129,7 @@ soupsieve==2.6
 SQLAlchemy==2.0.37
 starlette==0.45.3
 storage3==0.11.1
-streamlit==1.41.1
+streamlit==1.54.0
 StrEnum==0.4.15
 striprtf==0.0.26
 supabase==2.12.0
